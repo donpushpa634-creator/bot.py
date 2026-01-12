@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Masoom2018 – CEO of Saeed Group of Companies</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Roboto', sans-serif; margin:0; padding:0; background:#f9f9f9; color:#111; }
+    header { background:#1e1e2f; color:white; text-align:center; padding:60px 20px; }
+    header h1 { margin:0; font-size:2.5em; }
+    header p { margin:10px 0 0; font-size:1.1em; color:#ddd; }
+    header a { display:inline-block; margin:15px 10px; padding:12px 25px; background:#ffbf00; color:#111; text-decoration:none; font-weight:bold; border-radius:5px; }
+    section { padding:60px 20px; max-width:1000px; margin:auto; }
+    h2 { color:#1e1e2f; margin-bottom:20px; }
+    p { line-height:1.7; }
+    .products, .social-links { display:flex; flex-wrap:wrap; gap:15px; }
+    .products div, .social-links a { flex:1 1 200px; background:white; padding:15px; border-radius:8px; text-align:center; box-shadow:0 2px 5px rgba(0,0,0,0.1); text-decoration:none; color:#111; }
+    footer { background:#1e1e2f; color:white; text-align:center; padding:20px; }
+    @media(max-width:600px){ .products, .social-links { flex-direction:column; } }
+  </style>
+</head>
+<body>
+
+<!-- Header / Landing -->
+<header>
+  <h1>Masoom2018</h1>
+  <p>CEO of Saeed Group of Companies | Entrepreneur | Youth Influencer | Brand Creator</p>
+  <a href="#about">About Me</a>
+  <a href="#contact">Contact Me</a>
+</header>
+
+<!-- About Me -->
+<section id="about">
+  <h2>About Me</h2>
+  <p>Masoom2018 is a rising entrepreneurial force and the CEO of Saeed Group of Companies, based in Lahore, Pakistan. At just 24 years old, he has carved a name for himself as a youth influencer, brand creator, and business leader with international exposure and ambition.</p>
+  <p>Hailing from the respected Faqeer Hussain family of Head Balloki, Nankana Sahib, Masoom2018 represents a new generation of visionary Pakistanis who are proud of their heritage and committed to creating global impact. His journey from local beginnings to establishing himself in Canada is a testament to his determination, leadership, and forward-thinking mindset.</p>
+</section>
+
+<!-- Rishta Beauty -->
+<section id="rishta">
+  <h2>Founder of Rishta Beauty</h2>
+  <p>Under his leadership, Rishta Beauty has emerged as a trusted name in beauty and wellness, offering a diverse line of quality products with a focus on affordability and trust.</p>
+  <div class="products">
+    <div>Rishta Beauty Soap</div>
+    <div>Rishta Beauty Facial</div>
+    <div>Rishta Beauty Surf</div>
+    <div>Rishta Beauty Shampoo</div>
+    <div>Rishta Beauty Cream</div>
+    <div>Rishta Beauty Food Products</div>
+  </div>
+</section>
+
+<!-- Social Links -->
+<section id="social">
+  <h2>Follow & Connect</h2>
+  <div class="social-links">
+    <a href="https://www.tiktok.com/@Masoom2018" target="_blank">TikTok</a>
+    <a href="https://www.instagram.com/Masoom02018/" target="_blank">Instagram</a>
+    <a href="https://www.facebook.com/" target="_blank">Facebook</a>
+    <a href="https://www.threads.net/" target="_blank">Threads</a>
+    <a href="https://masoom2018.blogspot.com/" target="_blank">Official Blog</a>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <h2>Contact Me</h2>
+  <p>WhatsApp: <a href="https://wa.me/923250318112" target="_blank">+92 325 0318112</a></p>
+  <p>Location: Lahore, Pakistan 🇵🇰 | Currently in Canada 🇨🇦</p>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>© 2026 Masoom2018 | CEO of Saeed Group of Companies</p>
+</footer>
+
+</body>
+</html>
